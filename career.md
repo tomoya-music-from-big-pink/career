@@ -45,7 +45,7 @@ Pythonに変更し処理時間の大幅な短縮を行い、
 ツールの実行と結果確認を一体として行うように修正し、  
 バージョンアップやデータ移行の作業効率化を行った
 
-1. PostgreSQLのReplicationの導入
+1. PostgreSQLのReplicationの導入  
 DBサーバが単一障害点となっており、  
 DBサーバの停止によりサービス全体が停止することがあったため、  
 PostgreSQLのReplicationを提案  
